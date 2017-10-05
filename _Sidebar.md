@@ -6,6 +6,7 @@
 * [Events](https://github.com/TitaniumSapphire/JavaMao/wiki/Events)
 * [Variables](https://github.com/TitaniumSapphire/JavaMao/wiki/Variables)
 * [Functions](https://github.com/TitaniumSapphire/JavaMao/wiki/Functions)
+* [Globals](https://github.com/TitaniumSapphire/JavaMao/wiki/Globals)
 * [Commands](https://github.com/TitaniumSapphire/JavaMao/wiki/Commands)
 * [Logical Statements](https://github.com/TitaniumSapphire/JavaMao/wiki/Logical-Statements)
 * [Loops](https://github.com/TitaniumSapphire/JavaMao/wiki/Loops)
