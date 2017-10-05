@@ -1,6 +1,7 @@
 # Introduction
 * [Wiki Homepage](https://github.com/TitaniumSapphire/JavaMao/wiki)
 * [What is MSL?](https://github.com/TitaniumSapphire/JavaMao/wiki/What-is-MSL%3F)
+* [Common MSL Syntax](https://github.com/TitaniumSapphire/JavaMao/wiki/Common-MSL-Syntax)
 
 # Language Syntax
 * [Events](https://github.com/TitaniumSapphire/JavaMao/wiki/Events)
