@@ -1,4 +1,4 @@
-# Introductory Pages
+# Introduction
 * [Wiki Homepage](https://github.com/TitaniumSapphire/JavaMao/wiki)
 * [What is MSL?](https://github.com/TitaniumSapphire/JavaMao/wiki/What-is-MSL%3F)
 
