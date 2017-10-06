@@ -3,6 +3,7 @@ Functions in MSL are near identically to functions (or methods) in other program
 * Because types are resolved at runtime, functions do not have a specific return type.
 * This also means that parameters do not have a specific type either. To ensure that parameters are of the right type, you can use the [typeof](https://github.com/TitaniumSapphire/JavaMao/wiki/Predefined-Functions:-Global-Namespace) function.
 * If a `return` command is not called within the function, then `null` will be returned as the default.
+* Methods do not currently support overloading.
 
 # Syntax
 ## Calling Functions
@@ -10,7 +11,23 @@ Calling functions in MSL is very similar to calling functions in many other prog
 
 Some examples of calling functions could be like this:
 ```
-todo
+//start of MSL script
+
+Event::CardPlaced {
+  //calls the doSomething method, with no parameters
+  doSomething()
+
+  //calls the doSomethingElse method with 2 parameters
+  doSomethingElse("a string", 1337)
+
+  //calls the getSomething method with 1 parameter, and saves its value
+  var theReturnedValue = getSomething("some string")
+  
+  //prints what the function call returned
+  println(theReturnedValue)
+}
+
+//end of MSL script
 ```
 
 ## Declaring Functions
@@ -38,3 +55,6 @@ Event::CardPlaced {
 
 //end of MSL script
 ```
+
+# Interpreting Functions
+At compile-time, functions declarations are assigned to code blocks. When an Event is compiled, all [pre-defined MSL functions](https://github.com/TitaniumSapphire/JavaMao/wiki/Predefined-Functions) are assigned to that block. All code within a function is compiled at compile-time as well. Variables defined within a function and the function's parameters are assigned to the function's code block.
