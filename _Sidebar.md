@@ -14,7 +14,7 @@
 
 # Language Features
 * Predefined Variables
-  * Global Namespace
+  * [Global Namespace](https://github.com/TitaniumSapphire/JavaMao/wiki/Predefined-Functions:-Global-Namespace)
   * Type Namespace
 * Predefined Functions
   * Global Namespace
