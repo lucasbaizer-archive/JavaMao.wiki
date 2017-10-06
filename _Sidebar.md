@@ -14,10 +14,10 @@
 
 # Language Features
 * Predefined Variables
-  * [Global Namespace](https://github.com/TitaniumSapphire/JavaMao/wiki/Predefined-Functions:-Global-Namespace)
+  * Global Namespace
   * Type Namespace
 * Predefined Functions
-  * Global Namespace
+  * [Global Namespace](https://github.com/TitaniumSapphire/JavaMao/wiki/Predefined-Functions:-Global-Namespace)
   * Math Namespace
   * String Namespace
   * Player Namespace
