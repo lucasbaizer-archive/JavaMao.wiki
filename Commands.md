@@ -1,7 +1,7 @@
 # What are Commands?
 Commands in MSL are predefined native instructions which act similar to functions. Commands are used for a wide variety of things. Users cannot define commands-- they are built-in to the language and are specifically looked for by the interpreter.
 
-A command can be defined as any statement which begins with a _command keyword_. Commands are simply run by their command keyword being referenced. They sometimes have a parameter after the command keyword, separated by a space. There are set of predefined command keywords in MSL. Below are descriptions of each command.
+A command can be defined as any statement which begins with a _command keyword_. Commands are simply run by their command keyword being referenced. They sometimes have a parameter after the command keyword, separated by a space. There are set of predefined command keywords in MSL.
 
 # Syntax
 Some examples of command calls could be like this:
@@ -22,6 +22,7 @@ Event::CardPlaced {
 //end of MSL script
 ```
 
+# MSL Commands
 ## Break
 The `break` command is used to exit loops. You can learn more about it on the [loops wiki page](https://github.com/TitaniumSapphire/JavaMao/wiki/Loops).
 
