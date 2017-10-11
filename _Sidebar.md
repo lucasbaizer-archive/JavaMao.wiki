@@ -18,6 +18,6 @@
   * Type Namespace
 * [Predefined Functions](https://github.com/TitaniumSapphire/JavaMao/wiki/Predefined-Functions)
   * [Global Namespace](https://github.com/TitaniumSapphire/JavaMao/wiki/Predefined-Functions:-Global-Namespace)
-  * Math Namespace
+  * [Math Namespace](https://github.com/TitaniumSapphire/JavaMao/wiki/Predefined-Functions:-Math-Namespace)
   * String Namespace
   * Player Namespace
