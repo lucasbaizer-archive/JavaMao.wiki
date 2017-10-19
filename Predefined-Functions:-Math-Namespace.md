@@ -66,3 +66,15 @@ The Math::**floor**(_Number_) function returns an integer _Number_ which is equi
 [#]() Math::**ceil**(_Number_) returns _Number_
 
 The Math::**ceil**(_Number_) (ceiling) function returns an integer _Number_ which is equivalent to the next greatest whole number to the parameter, unless the parameter is a whole number, in which case itself is returned.
+
+[#]() Math::**round**(_Number_) returns _Number_
+
+The Math::**round**(_Number_) function returns an integer _Number_ which is equivalent to the nearest whole number to the parameter. This can be more simply defined as if the first digit after the mantissa is greater than or equal to five, then the result is the `ceil` of the parameter, but otherwise, if the first digit after the mantissa is less than five, then the result is the `floor` of the parameter.
+
+[#]() Math::**log**(_Number_) returns _Number_
+
+The Math::**log**(_Number_) function returns an integer _Number_ which is equivalent to the mathematical logarithm of the parameter with base _e_, where _e_ is [Euler's number](https://en.wikipedia.org/wiki/E_(mathematical_constant)).
+
+[#]() Math::**log10**(_Number_) returns _Number_
+
+The Math::**log10**(_Number_) function returns an integer _Number_ which is equivalent to the mathematical logarithm of the parameter with base 10.
