@@ -2,7 +2,7 @@
 Loops are control flow systems used to repeatedly run code for a certain set of given parameters. The two types of loops in MSL are `for` loops and `while` loops, which have different syntax but run identically to Java loops. `for` loops are used to iterate over a value and change that value for each iteration, whereas `while` loops are used to continuously run code while a given boolean expression is true.
 
 # Syntax
-## For loops
+## For Loops
 For loops begin with a parameter, which is either a reference to an existing variable, setting a value to an existing variable, or declaring and setting a value to an existing variable. This is followed by the `->` operator, called the `goes to` operator. After the `->`, the value which the variable ends at is specified. Each iteration of the loop, `1` is added to the variable.
 
 Here are three equivalent for loops:
@@ -41,7 +41,7 @@ Event::CardPlaced {
   var x = 0
   while(x < 10) {
     println(x)
-    x = Math::add(x, 1)
+    x = Math::sum(x, 1)
   }
 }
 
