@@ -15,9 +15,9 @@ The **suit**(_Card_) function returns the _Suit_ of a given card, i.e. `CLUBS`, 
 
 The **below**(_Integer_) function returns the card which is _x_ cards below the currently played card, where _x_ is the parameter to the function. This means that `below(0)` returns the current card, `below(1)` returns the card below the current card, and so on. If the parameter supplied is larger than the size of the amount of cards played, then the bottom most card is returned.
 
-[#]() **println**(_String_) returns _null_
+[#]() **println**(_any_) returns _null_
 
-The **println**(_String_) function prints out the given parameter with a newline appended to the end to the standard out. This is useful for debugging complicated rules.
+The **println**(_any_) function prints out the given parameter with a newline appended to the end to the standard out. This is useful for debugging complicated rules.
 
 [#]() **typeof**(_any_) returns _string_
 
