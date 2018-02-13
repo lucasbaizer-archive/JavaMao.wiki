@@ -18,3 +18,7 @@ The **below**(_Integer_) function returns the card which is _x_ cards below the 
 [#]() **println**(_String_) returns _null_
 
 The **println**(_String_) function prints out the given parameter with a newline appended to the end to the standard out. This is useful for debugging complicated rules.
+
+[#]() **typeof**(_any_) returns _string_
+
+The **typeof**(_any_) function returns the class name of the object that was passed to it. For example, `typeof(below(1))` would return the string `Card`.
