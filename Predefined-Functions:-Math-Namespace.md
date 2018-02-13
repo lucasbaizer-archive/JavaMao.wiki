@@ -2,6 +2,21 @@
 The `Math` namespace contains functions which are used to perform mathematical functions on numbers. These functions include elementary math functions (add, subtract, etc), logarithmic and exponential functions, trigonometry functions, and a few others.
 
 # Functions
+[#]() Math::**sum**(_Number_, _Number_) returns _Number_
+
+The Math::**sum**(_Number_, _Number_) function returns a _Number_ which is equivalent to the sum of the two parameters.
+
+[#]() Math::**diff**(_Number_, _Number_) returns _Number_
+
+The Math::**diff**(_Number_, _Number_) function returns a _Number_ which is equivalent to the difference of the two parameters.
+
+[#]() Math::**mult**(_Number_, _Number_) returns _Number_
+
+The Math::**mult**(_Number_, _Number_) function returns a _Number_ which is equivalent to the product of the two parameters.
+
+[#]() Math::**div**(_Number_, _Number_) returns _Number_
+
+The Math::**div**(_Number_, _Number_) function returns a _Number_ which is equivalent to the dividend of the two parameters.
 
 [#]() Math::**random**() returns _Number_
 
